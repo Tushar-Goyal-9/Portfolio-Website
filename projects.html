@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio - Projects</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Tushar Goyal</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="education.html">Education</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <button onclick="toggleTheme()">Toggle Theme</button>
+  </header>
+
+  <div class="container">
+    <h2>Featured Projects</h2>
+    <div class="project-grid">
+      <div class="project-card">
+        <img src="https://via.placeholder.com/400x200" alt="Project 1" class="project-image">
+        <div class="project-info">
+          <h3>Project Name 1</h3>
+          <p>A brief description of your project and what technologies you used.</p>
+          <div class="project-tags">
+            <span class="project-tag">React</span>
+            <span class="project-tag">Node.js</span>
+            <span class="project-tag">MongoDB</span>
+          </div>
+          <button onclick="window.open('https://github.com/yourusername/project1')">
+            <i class="fab fa-github"></i> View on GitHub
+          </button>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <img src="https://via.placeholder.com/400x200" alt="Project 2" class="project-image">
+        <div class="project-info">
+          <h3>Project Name 2</h3>
+          <p>A brief description of your project and what technologies you used.</p>
+          <div class="project-tags">
+            <span class="project-tag">Python</span>
+            <span class="project-tag">Machine Learning</span>
+            <span class="project-tag">TensorFlow</span>
+          </div>
+          <button onclick="window.open('https://github.com/yourusername/project2')">
+            <i class="fab fa-github"></i> View on GitHub
+          </button>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <img src="https://via.placeholder.com/400x200" alt="Project 3" class="project-image">
+        <div class="project-info">
+          <h3>Project Name 3</h3>
+          <p>A brief description of your project and what technologies you used.</p>
+          <div class="project-tags">
+            <span class="project-tag">JavaScript</span>
+            <span class="project-tag">HTML/CSS</span>
+            <span class="project-tag">Firebase</span>
+          </div>
+          <button onclick="window.open('https://github.com/yourusername/project3')">
+            <i class="fab fa-github"></i> View on GitHub
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2025 Tushar Goyal | Built with HTML, CSS, JS</p>
+  </footer>
+</body>
+</html>
